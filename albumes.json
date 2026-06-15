@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "thriller",
+    "titulo": "Thriller",
+    "artista": "Michael Jackson",
+    "genero": "Pop",
+    "anio": 1982,
+    "sello": "Epic",
+    "pistas": 9,
+    "imagen": "thriller.avif",
+    "resumen": "El album mas vendido de la historia.",
+    "descripcion": "Album de Michael Jackson que redefinio la musica pop de los anos 80."
+  },
+  {
+    "slug": "dark-side-of-the-moon",
+    "titulo": "The Dark Side of the Moon",
+    "artista": "Pink Floyd",
+    "genero": "Rock",
+    "anio": 1973,
+    "sello": "Harvest",
+    "pistas": 10,
+    "imagen": "dark-side.avif",
+    "resumen": "Obra maestra del rock progresivo.",
+    "descripcion": "Disco conceptual que explora temas como el tiempo, la codicia y la muerte."
+  },
+  {
+    "slug": "back-in-black",
+    "titulo": "Back in Black",
+    "artista": "AC/DC",
+    "genero": "Rock",
+    "anio": 1980,
+    "sello": "Atlantic",
+    "pistas": 10,
+    "imagen": "back-in-black.avif",
+    "resumen": "El album de hard rock mas vendido de la historia.",
+    "descripcion": "Grabado como tributo al cantante Bon Scott, fallecido en 1980."
+  },
+  {
+    "slug": "rumours",
+    "titulo": "Rumours",
+    "artista": "Fleetwood Mac",
+    "genero": "Rock",
+    "anio": 1977,
+    "sello": "Warner Bros",
+    "pistas": 11,
+    "imagen": "rumours.avif",
+    "resumen": "Uno de los albums mas aclamados de los 70.",
+    "descripcion": "Grabado durante las tensiones personales entre los miembros de la banda."
+  },
+  {
+    "slug": "abbey-road",
+    "titulo": "Abbey Road",
+    "artista": "The Beatles",
+    "genero": "Pop",
+    "anio": 1969,
+    "sello": "Apple",
+    "pistas": 17,
+    "imagen": "abbey-road.avif",
+    "resumen": "El ultimo album grabado por los Beatles.",
+    "descripcion": "Conocido por su iconica portada y el medley del lado B."
+  },
+  {
+    "slug": "nevermind",
+    "titulo": "Nevermind",
+    "artista": "Nirvana",
+    "genero": "Rock",
+    "anio": 1991,
+    "sello": "DGC",
+    "pistas": 13,
+    "imagen": "nevermind.avif",
+    "resumen": "El album que llevo el grunge al mainstream.",
+    "descripcion": "Contiene el hit Smells Like Teen Spirit que cambio la musica de los 90."
+  },
+  {
+    "slug": "bad",
+    "titulo": "Bad",
+    "artista": "Michael Jackson",
+    "genero": "Pop",
+    "anio": 1987,
+    "sello": "Epic",
+    "pistas": 10,
+    "imagen": "bad.avif",
+    "resumen": "El sucesor de Thriller con 5 singles numero 1.",
+    "descripcion": "Album que contiene clasicos como Man in the Mirror y The Way You Make Me Feel."
+  }
+]
